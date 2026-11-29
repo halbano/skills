@@ -26,3 +26,5 @@ Instalación:
 4. En un chat escribí `/todoit-pendientes Llamar al contador por el cierre del mes` y seguí la configuración inicial.
 
 Estado: versión piloto, en prueba.
+
+Licencia: MIT. Ver [LICENSE](LICENSE).
